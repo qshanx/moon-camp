@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+*.log
+*.pem
+*.key
+*.zip
+*.mp4
+*.sqlite*
+*.db
+*.jsonl
+首局实录/

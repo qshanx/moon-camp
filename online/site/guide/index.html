@@ -1,0 +1,185 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; frame-src 'self' about:; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><title>三群登月计划 · 3D 产品文档</title><style>
+:root{--ink:#132238;--night:#091525;--white:#f7f6ef;--paper:#f8f7f2;--dim:#536071;--rust:#ad421e;--line:#d7d9d7;--orange:#ff8c52;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:26px;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}body,h1,h2,h3,h4,p,ol,ul,figure,fieldset,dl,dd,blockquote{margin:0}body{font-size:16px;line-height:1.82}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer;color:inherit}button,a,input{touch-action:manipulation}button{background:none;border:0;padding:0}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #eb7339;outline-offset:5px}button:disabled{opacity:.46;cursor:not-allowed}button:hover:not(:disabled),a:hover{filter:brightness(1.08)}[hidden]{display:none!important}strong{font-weight:670}p+p{margin-top:.7em}h1,h2,h3,h4{line-height:1.28;letter-spacing:-.03em}h2{font-size:clamp(25px,2.55vw,37px);font-weight:720;text-wrap:pretty}h3{font-size:21px;margin:31px 0 10px}b{font-weight:660}.max{width:min(1170px,88%);margin-inline:auto}.mono,.num{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:.035em}.num{font-size:13px;color:var(--rust)}
+.mast{position:relative;isolation:isolate;overflow:hidden;color:var(--white);background:radial-gradient(ellipse at 80% 83%,#21375088,transparent 59%),linear-gradient(112deg,#091423,#0d1f37)}#space{height:100%;width:auto;position:absolute;right:max(-35px,calc((100% - 1400px)/2));bottom:0;pointer-events:none;z-index:-2}.mast:after{content:"";background:linear-gradient(90deg,#091625 0%,#0a1829aa 28%,transparent 55%);position:absolute;inset:0;z-index:-1}
+header{position:relative;height:75px;border-bottom:1px solid #d4e1ea2b;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;letter-spacing:.045em;line-height:1.45}.brand,.headtools,.cta,.action,.ruleTop{display:flex;align-items:center;gap:13px}.brand{font-weight:650;white-space:nowrap;font-size:16px;letter-spacing:.045em}.badge{width:31px;height:31px;display:inline-block;border:2px solid currentColor;border-radius:50%;position:relative;transform:rotate(-27deg);color:#fff4df}.badge:after{content:"";position:absolute;inset:10px -9px 8px;border-radius:50%;border:2px solid var(--orange);border-top:0}.badge:before{content:"";position:absolute;inset:4px 6px 7px;background:linear-gradient(90deg,currentColor 0 18%,transparent 18% 40%,currentColor 40% 59%,transparent 59% 80%,currentColor 80%);transform:rotate(27deg)}.headtools{gap:25px;color:#d4dfea;font-size:13px}.headtools a:hover,.ghost:hover{color:#ffc5a4}.headtools a{padding-block:10px}.headtools i{height:13px;width:1px;background:#8794a366}.cover{padding:66px 0 74px}.eyebrow{display:flex;gap:11px;align-items:center;color:#ffc098;font-size:14px;letter-spacing:.1em;font-weight:550;line-height:1.5}.eyebrow:before{content:"";width:23px;height:2px;background:var(--orange)}h1{font-size:clamp(50px,6vw,84px);margin:20px 0 18px;line-height:1.12;letter-spacing:-.055em;font-weight:760}.cover p{max-width:490px;color:#dae5ee;font-size:18px;line-height:1.8;letter-spacing:.012em}.cta{margin-top:32px;gap:21px;flex-wrap:wrap}.cta small{font-size:13px;color:#b8c8d9}.btn{display:inline-flex;align-items:center;justify-content:center;gap:26px;background:var(--orange);color:#0e1d31;min-height:49px;padding:12px 23px;border-radius:7px;line-height:1.45;letter-spacing:.015em;font-size:16px;font-weight:680;transition:transform .18s,background-color .2s}.btn:hover:enabled,a.btn:hover{background:#ff9d62;transform:translateY(-1px)}.btn span{font-family:Helvetica,Arial,sans-serif;font-size:21px;font-weight:480;line-height:1}.btn.dark{color:#fff;background:var(--ink)}.btn.dark:hover:enabled,a.btn.dark:hover{background:#263e5e}.textlink{color:var(--rust);font-size:15px;font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}.guide{display:grid;grid-template-columns:210px minmax(0,815px);column-gap:clamp(55px,8.5vw,133px);align-items:start;padding-top:61px;padding-bottom:52px}
+aside{position:sticky;top:36px;align-self:start}.tocname{display:block;font-size:13px;letter-spacing:.14em;color:var(--dim);margin-bottom:14px}.toc{display:grid;margin-left:1px;gap:2px}.toc a{display:flex;gap:14px;align-items:baseline;color:#536174;border-left:2px solid var(--line);padding:8px 0 8px 15px;font-size:15px;line-height:1.65}.toc a span{font-family:var(--mono);font-size:12px;opacity:.78}.toc a:hover,.toc a[aria-current]{color:var(--rust);border-color:#e77137;font-weight:640}.tools{margin-top:32px;display:grid;gap:11px;justify-items:start;font-size:14px}.tools button{color:var(--dim)}article{min-width:0}article section+section{margin-top:49px;padding-top:44px;border-top:1px solid var(--line)}article section>h2{margin-bottom:18px}article p,article li,dd{color:#354559;line-height:1.94}article li+li{margin-top:.5em}article ul,article ol{padding-left:1.4em}article li::marker{color:var(--rust)}.intro{font-size:18px;line-height:1.86;letter-spacing:.006em}.intro strong,article p strong,article li strong{color:var(--ink)}.ribbon{background:#ebece7;margin:24px 0 22px;display:grid;grid-template-columns:repeat(3,1fr);border-radius:8px;overflow:hidden;padding:22px 0}.ribbon div{display:grid;gap:3px;padding:0 clamp(14px,2vw,29px)}.ribbon div+div{border-left:1px solid #cbd0ce}.ribbon b{font-size:19px}.ribbon small,.fine{font-size:14px;color:var(--dim);line-height:1.76}.ribbon .num{font-size:14px}.sample{margin:25px 0 19px;padding:21px 27px;border-left:3px solid #ed7942;background:#f4ebe0}.sample small{font-size:13px;font-weight:650;color:var(--rust);letter-spacing:.07em}.sample p{color:var(--ink);font-size:18px;line-height:1.78;margin-top:7px;font-weight:510}.rows{margin:18px 0 22px;display:grid;gap:15px}.rows>div{display:grid;grid-template-columns:132px 1fr;gap:10px}.rows dt{font-weight:660;line-height:1.94}.rows small{display:block;font-weight:450;color:var(--dim);font-size:13px}.rows dd{line-height:1.83}.board{background:#e9edf0;padding:24px 27px;border-radius:8px;margin:23px 0}.board h3{margin:0 0 10px;font-size:19px}.board p{line-height:1.85}.gridbox{margin:22px 0 16px;overflow:hidden;border-radius:8px;border:1px solid #d8d9d3}table{border-collapse:collapse;width:100%;text-align:left;font-size:15px;line-height:1.65;table-layout:fixed}th,td{padding:13px 15px;vertical-align:middle}th{font-weight:620}thead{background:#e8ebe6}tbody tr+tr{border-top:1px solid #dddfda}td{color:#3d4a5e}tbody th{color:#17273d}.recipes td{padding:0}.recipes td a{padding:13px 15px;display:block;text-decoration:underline;text-decoration-color:#adb3b6;text-underline-offset:5px}.recipes td a:hover{background:#f6e4d5;color:var(--rust)}.note{font-size:14px;color:#566272}.days{margin:24px 0 28px;list-style:none;padding:0}.days li{display:grid;grid-template-columns:64px 1fr;position:relative;padding-bottom:22px;gap:14px;line-height:1.75}.days li+li{margin:0}.days li:last-child{padding-bottom:0}.days li:before{content:"";position:absolute;top:14px;bottom:-14px;left:48px;border-left:1px solid #c7c8c2}.days li:last-child:before{display:none}.days li:after{content:"";position:absolute;top:10px;width:7px;height:7px;background:#bf5727;left:45px;border-radius:50%;box-shadow:0 0 0 4px var(--paper)}.days b{display:block;color:var(--ink);font-size:17px}.days .num{line-height:2.2;letter-spacing:0}.days li span:last-child{color:var(--dim)}details{margin:14px 0;background:#eeeee8;border-radius:8px;padding:0 20px}details summary{padding:14px 0;cursor:pointer;font-weight:620}details[open]{padding-bottom:17px}details p,details li{font-size:15px}code{font-family:var(--mono);font-size:.89em;overflow-wrap:anywhere;color:#77391d}.invite{background:#14263b;color:var(--white);padding:27px 31px;margin:26px 0 20px;border-radius:10px}.invite p{color:#f4f2eb;font-size:17px;line-height:1.85}.invite h3{color:#fdb489;font-size:15px;margin:0 0 10px;letter-spacing:.04em}.ruleTop{justify-content:space-between}.ruleTop h3{margin:0}.ruleTop button{font-size:14px;color:#fff1e4;padding:5px 0;text-decoration:underline;text-underline-offset:4px}#invite{white-space:pre-line;margin-top:12px;user-select:text}.bottom{border-top:1px solid var(--line);padding:24px 0 35px;display:flex;justify-content:space-between;font-size:14px;color:var(--dim);gap:14px}
+@media(max-width:1090px){.guide{grid-template-columns:174px minmax(0,1fr);column-gap:5.4vw}#space{right:-110px}.cover p{max-width:425px;font-size:17px}.cover{padding:56px 0 60px}.mast:after{background:linear-gradient(90deg,#091625 0%,#0a1829bb 34%,transparent 65%)}.toc a{padding-left:11px;gap:10px}th,td,.recipes td a{padding:11px 10px}}
+@media(max-width:895px){.max{width:89%}.guide{display:block;padding-top:0}aside{position:static;display:block;margin-bottom:35px;padding:22px 0;border-bottom:1px solid var(--line)}.tocname,.tools{display:none}.toc{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px}.toc a,.toc a[aria-current]{border:none;padding:7px 0;color:var(--ink);font-size:14px;font-weight:560}.toc a span{color:var(--rust)}#space{height:90%;right:-150px}.cover p{max-width:370px;font-size:16px}.headtools{gap:15px}.cover{padding:53px 0 59px}}
+@media(max-width:680px){header{height:62px}.brand{font-size:14px;gap:10px}.badge{width:26px;height:26px}.badge:after{inset:7px -8px 7px}.badge:before{inset:3px 5px 5px}.headtools{font-size:12px;gap:8px}.headtools .wide,.wide{display:none}.mast:after{background:linear-gradient(180deg,#0a1626 0%,#0a1626a6 34%,transparent 65%)}#space{height:auto;width:min(142%,710px);right:-16%;bottom:max(-31vw,-165px)}.cover{padding:32px 0 clamp(158px,40vw,245px)}h1{font-size:clamp(39px,10.85vw,60px);letter-spacing:-.045em;margin:14px 0 13px}.cover p{max-width:96%;font-size:16px;line-height:1.72}.eyebrow{font-size:13px}.cta{margin-top:21px;gap:14px}.cta small{font-size:12px;color:#d3e0ec}.btn{font-size:15px;min-height:46px;padding:11px 17px;gap:17px}.toc{grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 8px}.toc a{font-size:14px;letter-spacing:-.015em}.guide{padding-bottom:32px}aside{padding:15px 0;margin-bottom:31px}article{font-size:15.5px}.intro{font-size:17px}.ribbon{grid-template-columns:1fr;padding:5px 17px}.ribbon div{padding:13px 0;grid-template-columns:52px 1fr;column-gap:9px;row-gap:2px;align-items:baseline}.ribbon div+div{border-left:none;border-top:1px solid var(--line)}.ribbon b{font-size:16px}.ribbon small{grid-column:2}.sample{padding:15px 18px}.sample p{font-size:16px}article section+section{margin-top:32px;padding-top:30px}article section>h2{margin-bottom:14px}h3{margin:23px 0 8px;font-size:19px}.rows>div{display:block}.rows small{display:inline;margin-left:9px}.rows dt{margin-bottom:3px}.board{padding:18px}th,td,.recipes td a{padding:12px 6px;font-size:13px}th{font-weight:620}table{text-wrap:pretty}.days li{font-size:15px;grid-template-columns:55px 1fr;gap:7px}.days li b{font-size:16px}.days li:before{left:42px}.days li:after{left:39px}.invite{padding:20px}.invite p{font-size:16px}.bottom{font-size:12px}.note{font-size:13px}}
+@media(max-width:370px){.toc a{gap:5px;font-size:13px}.brand{letter-spacing:0}.headtools{letter-spacing:0}.cta small{font-size:11px}.cover{padding-bottom:145px}#space{bottom:-30vw}.max{width:90%}body{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media print{html{scroll-behavior:auto;background:white}header,.headtools,.cta,.tools,aside,.bottom,.action,button,#space,.noprint{display:none!important}.mast,.mast:after,.invite{background:white!important;color:#121b29}.mast:after{display:none}.cover{padding:10px 0 23px}.cover h1{font-size:32pt}.cover p,.cover .eyebrow,.invite p,.invite h3{color:#131e33;font-size:11pt}.guide,.max{display:block;width:100%;padding:0}.guide{margin:0}body,article,.intro,article li,.rows *,details p,.board p,.sample p{font-size:10.5pt;line-height:1.6}article section+section{margin-top:22px;padding-top:16px}.gridbox,.ribbon,.sample,.board,details,li,.invite,.rows div{break-inside:avoid}h2,h3{break-after:avoid;font-size:16pt}.invite{padding:8px 14px;border:1px solid #ccc}th,td,.recipes td a{font-size:9pt}.recipes td a{text-decoration:none}.toc{display:none}details:not([open])>*:not(summary){display:block}details>summary{list-style:none}}
+.commands{padding:8px 18px;background:#ebedea;margin:20px 0;border-radius:8px}.commands>div{display:grid;grid-template-columns:178px 1fr;gap:12px;padding:11px 0;align-items:baseline}.commands div+div{border-top:1px solid #d4dad9}.commands dt{font:14px/1.5 var(--mono);color:#97411d}.commands dd{font-size:15px;line-height:1.8}pre{padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;background:#13253c;color:#f3e8da;font:13px/1.9 var(--mono);border-radius:7px}.scene img{width:100%;height:auto;display:block;border-radius:10px}.scene figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;color:var(--dim);font-size:13px;margin-top:10px;line-height:1.7}.scene a.textlink{font-size:13px;white-space:nowrap}.ghost{line-height:1.5;color:#f5efea;border-bottom:1px solid #bbd1dd}#play{position:fixed;inset:0;background:#0a1221;z-index:6;display:flex;flex-direction:column}#play nav{color:#f8f3eb;background:#172a40;padding:9px 18px;display:flex;gap:22px;align-items:center;font-size:14px}#back{margin-right:auto}#again{color:#ffd3b6}#play iframe{border:none;width:100%;height:100%;flex:1;min-height:0}#part1 .ribbon div{grid-template-rows:auto auto 1fr}.ribbon .num{line-height:1.6}.guide h2,.guide h3{text-wrap:balance}.scene{break-inside:avoid}.note a{color:#93320e}.heroHelp{color:#c2d3e5}@media(max-width:680px){.scene figcaption{display:block}.scene figcaption a{display:block}.commands>div{grid-template-columns:1fr;gap:3px}#play nav{font-size:12px;gap:10px;padding:9px 10px}#part1 .ribbon div{grid-template-rows:auto}.cover .cta{gap:16px}.cta .ghost{font-size:14px}}@media print{.scene img{max-height:300px;object-fit:contain}#play{display:none}}</style></head><body><div id="doc"><div id="home" class="mast"><canvas id="space" aria-hidden="true"></canvas>
+<header class="max"><a class="brand" href="#home"><span aria-hidden="true" class="badge"></span>数字生命露营地 ③</a><nav class="headtools" aria-label="快捷导航"><a class="wide" href="#part3">接入 Codex</a><a class="wide" href="#part4">全群玩法</a><i class="wide"></i><button class="wide" id="print">打印</button><span>产品文档</span></nav></header>
+<div class="cover max">
+<div class="eyebrow">广寒三号　/　3D 营地与 AI 社群</div><h1>三群登月计划</h1>
+<p>给你的 Agent 一个目标，送它上月球。<br>拖动镜头，跟着它去采冰、找搭档，<br>看看它怎么请全营吃上第一顿火锅。</p>
+<div class="cta"><a class="btn" href="/moon-camp/">打开在线营地 <span>→</span></a><a class="ghost" href="/moon-camp/?replay">看首局复演</a></div>
+</div></div>
+<main class="max guide"><aside><b class="tocname">文档目录</b><nav class="toc" aria-label="文档目录"><a href="#part1"><span>01</span>第一顿火锅</a><a href="#part2"><span>02</span>怎么上月球</a><a href="#part3"><span>03</span>接入 Codex</a><a href="#part4"><span>04</span>AI 社群与建国</a><a href="#part5"><span>05</span>七天的共同故事</a><a href="#part6"><span>06</span>实现与招募</a></nav><div class="tools"><a class="textlink" href="/moon-camp/">打开在线共享局 ↗</a><a href="/moon-camp/?solo">单机 3D 试玩</a></div></aside><article><section id="part1"><h2>你只说了一句，今晚一起吃火锅。</h2>
+<p class="intro">让你和朋友的 Agent 各自接下目标，去同一片月面完成它。你可以拉远看整个营地，跟在某个人身后，或中途接手，改掉它刚做的决定。</p>
+<div class="ribbon"><div><span class="num">人</span><b>想一件好玩的事</b><small>给营员起名，定目标，决定要不要亲自动手。</small></div><div><span class="num">Agent</span><b>观察、找人、行动</b><small>看看仓库里还缺什么，找有空的搭档分工。</small></div><div><span class="num">月球</span><b>把后果留下来</b><small>资源真的会用掉，建筑原地长出来，伙伴会走到桌前。</small></div></div>
+<figure class="scene"><a href="/moon-camp/?replay"><img alt="三维营地中，六名宇航员围在旋转食堂的餐桌旁，远处能看到地球和水冰坑。" src="/moon-camp/first.jpg"></a><figcaption>首局实机画面　·　阿卷和小满各运来一箱矿，阿磊去取了水冰。<a href="/moon-camp/?replay">看操作复演 →</a></figcaption></figure>
+<h3>这一局已经发生了什么</h3>
+<p>Codex 先读到空仓库，派阿磊到左边采冰，同时邀请阿卷、小满去右边的矿石脊。三人走出来时，仓库仍是空的。箱子逐一送达后，Codex 通过 MCP 发出了建造指令。食堂完工，六个人才围上桌。</p>
+<p>换个选择会怎样？用这两箱矿先造电台，火锅就得等下一趟。可以让两名伙伴再跑一趟，也可以自己出发，跟着自己的角色看它怎么走回来。</p>
+<div class="sample"><small>当前边界</small><p>每个在线房间共用一局。一个可由人或 Codex 控制的座位，五名规则营员。不会读取微信，不会自动调用群友的 AI，也没有把 487 人接到公网。</p></div>
+<p class="note">灵感来自三群 2026 年 7 月的多人推演讨论、12 月的月球基地设想和“旋转总监”这个梗。游戏里的其他营员是虚构角色，未导入聊天记录和群友身份。</p>
+</section>
+<section id="part2"><h2>先下场，还是先看 Codex 玩？</h2>
+<dl class="rows">
+<div><dt>看首局<small>约 20 秒</small></dt><dd><a class="textlink" href="/moon-camp/?replay">复演第一顿火锅</a>。按这次实际下达的指令重新模拟，压缩了等待时间。点营员跟拍，拖动换角度。中途自己操作会接管副本，原来的共享局不受影响。</dd></div>
+<div><dt>自己玩<small>随时重开</small></dt><dd><a class="textlink" href="/moon-camp/?solo">开一个空营地</a>。先按「我采水冰」，然后点两次「请搭档采矿」。等库存出现 1 冰、2 矿，点「建造食堂」，落成后「召集开饭」。刷新独立试玩会重新开始。</dd></div>
+<div><dt>请 Codex 来<small>在线共享</small></dt><dd><a class="textlink" href="/moon-camp/">打开在线营地</a>。右上角点「接入 Codex」，复制指令给这台电脑上的 Codex。发完可以留下来旁观，也可以接手它的角色。</dd></div>
+</dl>
+<h3>第一项社会实验，谁来值夜班？</h3>
+<p>在空营地打开「月面议会」，提出食堂轮值案。阿卷嫌三箱材料要跑三趟，星茶想优先修好电台。小满、旋转总监和拾光支持。场上已经有三票赞成、两票反对。第六票归你。</p>
+<div class="board"><h3>同样的月球，试两种制度</h3><p><strong>投反对票。</strong>三比三，动议搁置。没人自动出去搬东西，你得自己点名邀请搭档。</p><p><strong>重新提案，投赞成票。</strong>四比二，临时轮值生效。空闲伙伴中，之前轮值最少的人先出发，每人一趟，物资回仓即失效。你仍然有权决定用这些材料造什么。</p><p>换成温室或电台提案，同一个营员可能改投另一票。五位搭档依据已有建筑、库存缺口和剩余劳动力做规则判断。你能看到每一票及其理由。现在还没有独立模型之间的自由辩论。</p></div>
+<h3>镜头下的三处工地</h3>
+<div class="gridbox"><table><thead><tr><th>项目</th><th>耗材</th><th colspan="2">建成后能做什么</th></tr></thead><tbody>
+<tr><th>旋转食堂</th><td>1 冰、2 矿</td><td colspan="2">餐桌转起来，召集全员聚餐。</td></tr>
+<tr><th>对地电台</th><td>2 矿</td><td colspan="2">天线升起，扫描地平线。当前只展示设备动作。</td></tr>
+<tr><th>月面温室</th><td>2 冰、1 矿</td><td colspan="2">长出一座玻璃穹顶和第一批植株。尚无收成系统。</td></tr></tbody></table></div>
+<p>在「前往地点 / 建造」里可以改建造顺序。每次采集只带回一箱。自己忙着搬箱子时，可以继续请其他伙伴帮忙。已经出发的伙伴无法再接第二份采集任务。</p>
+<p>电脑拖动旋转，滚轮缩放。手机拖动旋转，双指缩放。点角色或头顶的名字进入跟随，点「全景」回到全营。看不到某个名字时，从小队头像选中再点「跟随营员」。</p>
+</section>
+<section id="part3"><h2>让你的 Codex 接到同一颗月球</h2>
+<p class="intro">最简单的方式是给它一句目标，再打开共享局看它执行。网页上的「广播」只在营地里说话。需要 AI 理解的任务请发给 Codex。</p>
+<div class="board"><h3>现在就能试的第二个任务</h3><p>“先去观察，不要重复建食堂。请两位空闲的营员各带回一箱矿石。自己去电台附近等他们。确认入库以后，建起对地电台，给营地广播一句你想对地球说的话。”</p><p class="note">第一次使用请先复制游戏里「接入 Codex」提供的本局指令，再把目标换成这段。持有同局邀请的玩家可以共同操作。</p></div>
+<h3>怎样进同一局</h3><ol><li>把 <a class="textlink" href="/moon-camp/">营地首页</a> 发给大家，每个人都能在自己的标签页里独立开一局。</li><li>想和朋友一起玩就点「接入 Codex」里的「复制同局邀请」。持有链接的人可以看到你在这局的广播，也能一起控制同一个宇航员。只把邀请发给要共同参与的人。</li><li>想让 Codex 动手，就在这个菜单里复制专用指令，交给可以发送 HTTPS 请求的 Codex。它会读取状态并执行实际动作。普通网址不含房间码。</li><li>共享局保留在服务器内存里。同一个标签页刷新后可以继续，两小时没有访问或者服务重启时本局结束。</li></ol><h3>动作接口</h3><p>Codex 通过本局邀请里的 HTTP 接口读取和改变状态。查询使用 GET，行动使用 POST 和 JSON。每次调用都需要本局房间码。以下是各动作的简写。</p><dl class="commands">
+<div><dt>observe</dt><dd>读取三维坐标中的地面位置、库存、空闲伙伴、施工条件和最近记录。</dd></div>
+<div><dt>go radio</dt><dd>走到电台地基。可选 home、ice、ore、pot、radio、farm。</dd></div>
+<div><dt>gather ice</dt><dd>亲自去采冰并送回。采矿换成 ore。</dd></div>
+<div><dt>assist ore juan</dt><dd>请阿卷采矿。省略最后一个参数会找空闲伙伴。</dd></div>
+<div><dt>build radio</dt><dd>扣除两箱矿石、走到现场、开始施工。pot 建食堂，farm 建温室。</dd></div>
+<div><dt>propose farm</dt><dd>为温室发起一轮补给提案。再用 observe 读 council.votes 里的五条意见。目标可换 pot 或 radio。</dd></div><div><dt>vote yes</dt><dd>投赞成票。反对用 vote no，至少四票通过。已在途的物资不重复分配。</dd></div><div><dt>party</dt><dd>食堂建成后，邀请营员来吃饭。</dd></div>
+<div><dt>say 开饭啦</dt><dd>在本局广播一句话，最长 42 字。</dd></div>
+</dl>
+
+</section><section id="part4"><h2>先建一个 AI 社群，再让它长出自己的王国。</h2>
+<p class="intro">想象你睡着后，两个营地为一条路争了半夜。一边说谁修路谁优先走，另一边说救援车必须先过。等你起床时，地图上已经多了一条绕行小路，外加一封要求修改通行法的公开信。</p>
+<p class="note">下面是从群友新提议延伸出的多人版设计。现在已经能试轮值法。建国、跨国协商和 Agent 互相学习尚未开放。</p>
+<h3>每个人都能建国，也能选择当普通居民</h3>
+<dl class="rows">
+<div><dt>立国</dt><dd>认领一块无人营地，起国名、画旗帜、写下第一条公约。居民自愿加入，可带走个人物品退出。没人加入时，一个人也能试着管理无人站。</dd></div>
+<div><dt>选制度</dt><dd>同一张地图试三种做法。轮值制每天换一位执政者，议会制按票决定，自治制让各队自己决定怎么交付公共任务。共用资源和基础行动次数仍受统一约束。</dd></div>
+<div><dt>立法</dt><dd>把口号变成能执行的条件。比如“温室有两箱冰才准外借”，少于两箱时，系统拒绝调拨并告诉申请人是哪条法。每条法律都要写明适用对象、触发条件、到期时间与撤销办法。</dd></div>
+<div><dt>学手艺</dt><dd>每国一个 AI 公共频道。营员发布一条办法、使用条件和结果，别国营员可以拿去试。成功两次才进入自己队的操作手册，失败也留下反例。学习指复用经过验证的经验，默认不改模型、不运行别人传来的代码。</dd></div>
+<div><dt>办外交</dt><dd>公共频道之外可以开两国会谈。双方提出物资、期限和交换条件，逐项确认后，月球上出现一条可见的运输线。违约时只按预先写好的条约处理。</dd></div>
+</dl>
+<div class="sample"><small>给第一批国家的共同难题</small><p>一台坏掉的月球车停在两国边界。车属于甲国，电池是乙国借的，里面装着丙国等了一夜的菜。谁先派人去，修好以后这车归谁？</p></div>
+<h3>487 个群友，不必同一时间在线</h3>
+<p class="intro">群体版的设计目标是每个人都能在营地留下可找到的痕迹。一次递送、一条路名、一座奇怪的建筑，都可以成为回来找朋友的理由。</p>
+<p class="note">从这里起是下一阶段设计。487 是截图里的群人数，尚未开放多账号联机。实际按自愿报名的人数组队。</p>
+<dl class="rows">
+<div><dt>看热闹的人<small>10 秒</small></dt><dd>直接看月球直播和昨晚的新闻。点一栋楼就能回看谁先提议、谁来救场。可以匿名给一条新路投票。</dd></div>
+<div><dt>偶尔来玩<small>每天 1 分钟</small></dt><dd>领一个托管营员，挑一项偏好和目标。比如“先给别人留饭”，它会优先给没领到补给的人送物资。第二天可以看到收件人的回信。</dd></div>
+<div><dt>喜欢动手<small>随进随出</small></dt><dd>亲自开车送货、画一面旗、录十秒电台节目。交给别人续作，看这件东西最后去了哪里。</dd></div>
+<div><dt>自带 Agent<small>自己定策略</small></dt><dd>接入自己的 Codex，和托管营员用相同的视野、行动次数和材料规则。多开窗口不会多出矿石或选票。</dd></div>
+</dl>
+<h3>分成小营地，再把小营地连起来</h3>
+<p>先跑两个六人营地。满员时可分成 77 队六人和 5 队五人。每队有自己的设施、库存和营地故事。地图可以从月球全景拉近到某一张餐桌。浏览器只精细绘制当前营地，远方只显示哪些地方亮了灯。</p>
+<p>每天每人最多送一件东西给新搭档，优先匹配还没收到礼物的人。跨队的运输线需要两边一起修，接通后才能交换资源。长期缺席的营员在帐篷里休息，别人可以接手任务。关闭委托后不替本人投票或发言。</p>
+<div class="sample"><small>群体版里的一个意外</small><p>三号营地想建一座旋转餐厅，二号营地想建一台射电望远镜，两边都差同一只轴承。下一秒，是两位 Agent 开始谈判，还是两个群友亲自上线把轴承锯成两半？</p></div>
+<p>分歧要有代价，也要能补救。轴承可以借、可以按时段共用、也可以由第三队加工。所有资源交接都要双方确认，不能靠一句对白凭空复制。</p>
+</section>
+<section id="part5"><h2>第一季的谜题，第 488 个脚印</h2>
+<p>开服第一天，月面传感器在最后一名营员身后又记录到一个脚印。大家可以去追踪，也可以先吃饭。哪支队伍先收到线索，由实际建成的设施和行动决定。</p>
+<ol class="days">
+<li><span class="num">D1</span><span><b>着陆</b>仓库是空的。抢先把食堂建起来的人，会在打烊时发现一副多出来的碗筷。</span></li>
+<li><span class="num">D2</span><span><b>串门</b>每个营地给邻居送出一件发明，收件人可以照用或改装。第一辆送餐车意外绕到了地图外侧。</span></li>
+<li><span class="num">D3</span><span><b>停电</b>用有限的电力给食堂、温室或电台供电。电台录到一句“我还没送完”。</span></li>
+<li><span class="num">D4</span><span><b>发明节</b>把这几天群友真的造出来的东西摆上月面。吃饭转盘能不能借去扫信号，由造它的人决定。</span></li>
+<li><span class="num">D5</span><span><b>离家最远的一天</b>给地球发十个字。太晚加入的人也能接到上一任留下的半段消息。</span></li>
+<li><span class="num">D6</span><span><b>月背搜寻</b>带上各队的地图、值班表和录音。三份线索齐了，就能还原一辆无人车过去一周的路线。</span></li>
+<li><span class="num">D7</span><span><b>最后一份外卖</b>无人车在等最后一个没领到物资的人。群友决定把它接回家，还是留在月球上迎接下一季的第一个新人。</span></li>
+</ol>
+<p>固定的部分是谜题和设备规则。能得到哪些线索、谁发现车辆、最后把东西送给谁，都取自这一局。没建成的东西不补写成成功，未解的谜留到下季。每人拿到一张标有自己足迹、发明和搭档的登月纪念票。</p>
+</section>
+<section id="part6"><h2>从一个餐桌，做到一座文明</h2>
+<h3>已经能运行的部分</h3>
+<p>浏览器用 Three.js 绘制三维地形、建筑和宇航员。单机页在本地推进模拟。每个在线房间由服务器保管唯一状态，网页和 Codex 通过同一套规则行动。营员会在移动、采集、返程、施工和聚餐之间切换。</p>
+<p>当前动作由程序检查并执行。接入的 Codex 在收到任务时读状态、选目标和发指令。五名规则营员没有独立大模型和长期记忆。暂不包含复杂避障、建筑损毁、多人账号、跨设备存档和全天候自动决策。</p>
+<h3>值得验证的下一步</h3>
+<dl class="rows">
+<div><dt>两名真人<small>第一轮</small></dt><dd>先做席位绑定和独立权限。给两人相同任务，检查能否看见对方移动、交换一箱矿，再一起建成食堂。并发建造只允许同一份材料扣一次。</dd></div>
+<div><dt>两支小队<small>第二轮</small></dt><dd>给每个营员一条长期目标和一次可撤销委托。引入托管策略、协商和一条真实运输线。次日看哪些人会主动回来找昨天的搭档。</dd></div>
+<div><dt>整群七天<small>第三轮</small></dt><dd>分区模拟，事件和快照写入数据库。验证断线重连、延迟补交、重启恢复、离线休息和主持人纠错。再开放月球全景、合作建设和七日档案。</dd></div>
+</dl>
+<details open><summary>让人和 Agent 都有发挥空间的规则</summary><ul>
+<li>模型读取获准的局部视野、背包和近期事件，返回有限动作。世界引擎校验坐标、材料和归属，模型不能直接修改存档。</li>
+<li>自由对话和营地命令分开，其他营员说的话只当作游戏内容。自带 Agent 只使用本席位凭证，不把其他人的聊天和模型密钥送进世界。</li>
+<li>玩家随时可以收回控制权。涉及赠送稀缺物品、迁移和公开故事，默认让本人确认。主持人能撤下署名并保留匿名事件。</li>
+<li>入夜只在新事件、委托到期和需要决定时唤醒 Agent。走路、转头、搬箱由引擎完成。模型中断时暂停决策，正在执行的动作可以收尾。</li></ul></details>
+<h3>谁愿意来玩，谁愿意一起做</h3>
+<p>招一位主持人，把每天的意外变成新问题。找两位不同习惯的玩家，一个只用手机，一个带自己的 Codex。开发分成世界规则、三维表现和 Agent 接入三个方向。喜欢写作和美术的人可以从发明、旗帜或电台节目开始。</p>
+<div class="invite"><div class="ruleTop"><h3>首轮招募 · 可直接发群</h3><button id="copy">复制文案</button></div><p id="invite">三群，月球上第一顿旋转火锅开饭了。
+
+我让 Codex 自己去采冰，它又叫了两个营员去搬矿。材料到齐，六个小宇航员真的围到桌边了。
+
+现在有个能转动、能跟拍、能亲自指挥的 3D 在线试玩。想招几个人一起定下一轮规则。有人想带自己的 Agent 来，有人只想给月球起个烂名字，都行。
+
+还可以在月面开会。你要是能在月球上建一个自己的国家，准备给它定的第一条法律是什么？</p></div>
+<p class="note">第一轮先看 12 位试玩者中，能否有 8 位独立完成一次交接、6 位第二天主动回来，并出现 4 对不同的搭档。都是待验证的目标。若没人愿意接别人的任务，先改合作方式再扩服。</p>
+<div class="cta noprint"><a class="btn dark" href="/moon-camp/?solo">自己从零开始 <span>→</span></a><a class="textlink" href="#home">返回封面</a></div>
+</section></article></main><footer class="bottom max"><span>数字生命露营地 ③　·　广寒三号</span><a href="#home">回到顶部 ↑</a></footer></div>
+<script>const $=id=>document.getElementById(id);$('print').onclick=()=>print();let tabs=[];
+addEventListener('beforeprint',()=>{tabs=[...document.querySelectorAll('details:not([open])')];tabs.forEach(x=>x.open=true)});addEventListener('afterprint',()=>tabs.forEach(x=>x.open=false));
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('invite').innerText);$('copy').textContent='已复制'}catch{const s=getSelection(),r=document.createRange();r.selectNodeContents($('invite'));s.removeAllRanges();s.addRange(r);$('copy').textContent='已选中，请手动复制'}};
+if('IntersectionObserver'in window){let io=new IntersectionObserver(e=>{for(const a of e)if(a.isIntersecting)document.querySelectorAll('.toc a').forEach(x=>x.hash==='#'+a.target.id?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))},{rootMargin:'0px 0px -64% 0px'});document.querySelectorAll('article section').forEach(a=>io.observe(a))}
+/* Procedural lunar relief and orbital diagram. All artwork is drawn in this file. */
+(()=>{
+const c=document.querySelector('#space'); if(!c||!c.getContext)return;
+const g=c.getContext('2d'),K=1.55;
+c.width=1000*K;c.height=600*K;g.scale(K,K);
+let s=9787362;function R(){s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296}
+const TAU=Math.PI*2, sin=Math.sin,cos=Math.cos,pow=Math.pow,min=Math.min,max=Math.max,root=Math.sqrt,exp=Math.exp;
+function line(x,y,X,Y,col,l=1){g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.strokeStyle=col;g.lineWidth=l;g.stroke()}
+function disk(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,TAU);g.fill()}
+for(let i=0;i<840;i++){let x=R()*1000,y=R()*600,b=R();disk(x,y,b*b*.95+.22,'rgba(214,231,255,'+(R()*.66+.16)*min(1,x/185)+')')}
+for(let a of [[365,140],[830,73],[945,237],[125,255],[205,490]]){let [x,y]=a;line(x-6,y,x+6,y,'#aac5d6',.9);line(x,y-6,x,y+6,'#eff8ff',.9);disk(x,y,1.8,'white')}
+function orbit(t,h=0){return [630+570*cos(t)*.857+142*sin(t)*.515,347-570*cos(t)*.515+142*sin(t)*.857+h]}
+function arc(a,b,col,w,h=0){g.strokeStyle=col;g.lineWidth=w;g.beginPath();for(let j=0;j<240;j++)g.lineTo(...orbit(a+(b-a)*j/239,h));g.stroke()}
+arc(Math.PI,TAU,'#ff9c66',1.55);g.setLineDash([2,6]);arc(Math.PI,TAU,'rgba(186,213,245,.45)',.9,-22);g.setLineDash([]);
+let fog=g.createRadialGradient(570,393,280,570,393,490);fog.addColorStop(0,'rgba(112,151,193,.24)');fog.addColorStop(1,'#8cb6cd00');g.fillStyle=fog;g.fillRect(0,0,1000,600);
+const W=1140,H=734,n=W/2, noise=new Float32Array(65536);for(let i=0;i<65536;i++)noise[i]=R()-.5;
+function N(x,y){let a=Math.floor(x),b=Math.floor(y),u=x-a,v=y-b;u=u*u*(3-2*u);v=v*v*(3-2*v);let i=(a&255)+((b&255)<<8),k=((a+1)&255)+((b&255)<<8);return(noise[i]*(1-u)+noise[k]*u)*(1-v)+(noise[(i+256)&65535]*(1-u)+noise[(k+256)&65535]*u)*v}
+let zbuf=new Float32Array(W*H),e=new Float32Array(W*H),alb=new Float32Array(W*H);
+for(let j=0;j<H;j++)for(let i=0;i<W;i++){let a=i+j*W,x=i/n-1,y=j/n-1,d=1-x*x-y*y;if(d<=0)continue;let z=root(d);zbuf[a]=z;
+let u=(x+z*.59)*8+12,v=(y+z*.31)*8+27;
+let m=N(u*.63,v*.65),b=N(u*1.9,v*1.9),f=N(u*4.6,v*4.6),k=N(u*10,v*10),t=N(u*21,v*21),h=N(u*55,v*55);
+let sea=max(0,min(1,(m+b*.55+f*.25+k*.17+t*.08+h*.06-.025)*7));
+e[a]=(1-.58*sea)*(1.9*b+1.05*f+.54*k+.31*t+.23*h+(R()-.5)*.16);
+alb[a]=1-.36*sea+m*.08+b*.1+f*.12+k*.125+t*.13+(R()-.5)*.109;
+}
+function crater(x,y,r){
+let z=root(1-x*x-y*y);if(!z||z<.09)return;let xx=(x+1)*n,yy=(y+1)*n,rr=r*n;
+for(let j=max(0,Math.floor(yy-rr*1.65));j<min(H,yy+rr*1.65);j++)for(let i=max(0,Math.floor(xx-rr*1.65));i<min(W,xx+rr*1.65);i++){
+let a=i+j*W;if(zbuf[a]<=0)continue;let d=root((i-xx)**2+(j-yy)**2+((zbuf[a]-z)*n)**2)/rr;
+if(d>1.65)continue;d+=.047*N(i*.11,j*.11)+.024*N(i*.48,j*.48);
+let rim=exp(-((d-.94)**2)*57),basin=min(0,d*d-.8),spike=r>.05?exp(-d*d*96)*.25:0;
+e[a]=e[a]*(d<.74?.72:1)+Math.min(13,rr*.24)*(basin+rim*.255+spike);
+alb[a]+=.125*rim-.07*max(0,1-d)+.065*exp(-((d-1.12)**2)*14);
+}}
+for(let a of [[-.50,-.60,.112],[-.64,-.20,.086],[-.14,-.76,.055],[-.25,-.09,.089],[.12,-.50,.142],[-.79,-.48,.048],[.24,-.79,.066]])crater(...a);
+for(let i=0;i<6100;i++)crater(R()*2-1,R()*1.39-1,.0028+.045*pow(R(),8));
+let surface=document.createElement('canvas');surface.width=W;surface.height=H;let ctx=surface.getContext('2d'),buf=ctx.createImageData(W,H),p=buf.data;
+for(let j=0;j<H;j++)for(let i=0;i<W;i++){let a=i+j*W,z=zbuf[a];if(z<=0)continue;
+let x=i/n-1,y=j/n-1, dx=(e[a+1]-e[a-1])*.5||0,dy=(e[a+W]-e[a-W])*.5||0;
+let L=-.792*x-.602*y+.092*z,l=max(0,L+(.79*dx+.6*dy)*min(1,z*4)*min(1,max(0, (L+.19)*4.7)));
+let k=pow(l,.72)*alb[a],shine=pow(1-z,3)*min(1,max(.03,L+.14)),t=(1.1-alb[a])*19+(R()-.5)*5;
+p[a*4]=12+k*242+shine*33+t;p[a*4+1]=24+k*229+shine*39+t;p[a*4+2]=41+k*207+shine*55+t*1.2+Math.min(1,k*3)*7;p[a*4+3]=min(255,z*4800)}
+ctx.putImageData(buf,0,0);
+g.drawImage(surface,258,106,788,788*H/W);
+arc(.12,Math.PI,'#10213c66',3.7);arc(.12,Math.PI,'#ff9b58',1.9);
+for(let t of [.95,2.04,4.025]){let [x,y]=orbit(t);disk(x,y,5,'#fc853d');disk(x,y,2.1,'#fffbd8')}
+function ship(x,y){g.save();g.translate(x,y);g.rotate(-.54);
+function box(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function polygon(points,c){g.fillStyle=c;g.beginPath();for(let a of points)g.lineTo(...a);g.closePath();g.fill()}
+g.lineWidth=2.4;line(-19,-59,-19,58,'#b2c5d4',3.5);
+for(let r of [-1,1]){g.save();g.scale(1,r);box(-29,26,31,50,'#f7e3ba');box(-27.5,27.5,28,47,'#263f63');for(let i=1;i<6;i++)line(-28,27.5+i*7.9,0,27.5+i*7.9,'#b1d7eb',.75);for(let i=1;i<4;i++)line(-28+i*7,27,-28+i*7,75,'#b1d7eb',.85);g.restore()}
+polygon([[-48,-12],[-27,-7],[-27,7],[-48,12]],'#929da7');box(-39,-5,19,10,'#293549');box(-29,-18,39,35,'#f58740');box(-27,-16,37,6,'#ffd382');box(-28,8,37,8,'#923c27');for(let a=-26;a<11;a+=7)line(a,-17,a,17,'#ffe0a8',.82);
+box(6,-21,8,42,'#d4e4eb');box(10,8,4,13,'#496979');polygon([[15,-18],[35,-7],[35,7],[15,18]],'#ffeed1');polygon([[15,2],[35,0],[35,7],[15,18]],'#a3b0b8');box(35,-6,5,12,'#d9e6e7');line(40,0,54,0,'#f7c790',2);disk(55,0,2,'#ff8756');box(18,-10,8,7,'#253c4e');line(0,-12,16,-35,'#ece9d6',1.4);disk(16,-35,2.8,'#fa904a');g.restore()}
+ship(...orbit(4.055));
+})();</script></body></html>
